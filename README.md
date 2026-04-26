@@ -27,9 +27,10 @@
 ---
 
 ## 🚀 About Me
- 
+
 - 💻 Passionate in **Fullstack Web & Mobile Development**  
-- ⚡ Turning ideas into real-world digital solutions  
+- 🔍 Highly curious and committed to continuous learning through experience and exploration  
+- 🚀 Adaptable, growth-oriented, and eager to contribute in professional environments and projects
 
 ---
 
@@ -53,15 +54,6 @@
 📱 Develop mobile apps with **Flutter**  
 🤖 Explore **AI & automation** for real-world use  
 🎯 Focus on performance, usability, and clean UI  
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rizkhategar&show_icons=true&theme=tokyonight&hide_border=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizkhategar&layout=compact&theme=tokyonight&hide_border=true" height="150"/>
-</p>
 
 ---
 
